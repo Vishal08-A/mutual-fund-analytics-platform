@@ -1,0 +1,22 @@
+file_name,rows,columns,missing_values,duplicate_rows
+aum_by_fund_house.csv,90,5,0,0
+Axis_Bluechip_119092.csv,3704,4,0,0
+Axis_Large_Cap_120465.csv,3447,4,0,0
+benchmark_indices.csv,8050,3,0,0
+category_inflows.csv,144,3,0,0
+fund_master.csv,40,15,0,0
+ICICI_Bluechip_120503.csv,3447,4,0,0
+ICICI_Prudential_Bluechip_120586.csv,3438,4,0,0
+industry_folio_count.csv,21,6,0,0
+investor_transactions.csv,32778,13,0,0
+Kotak_Bluechip_120841.csv,3441,4,0,0
+Kotak_Large_Cap_120152.csv,3437,4,0,0
+live_nav_125497.csv,3232,2,0,0
+monthly_sip_inflows.csv,48,6,12,0
+nav_history.csv,46000,3,0,0
+Nippon_India_Large_Cap_118632.csv,3438,4,0,0
+Nippon_Large_Cap_118632.csv,3438,4,0,0
+portfolio_holdings.csv,322,8,0,0
+SBI_Bluechip_119551.csv,3375,4,0,0
+SBI_Large_Cap_119598.csv,3448,4,0,0
+scheme_performance (1).csv,40,19,0,0
