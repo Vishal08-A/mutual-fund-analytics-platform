@@ -1,5 +1,25 @@
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
 *.py[cod]
-.vscode/
+
+# Environment variables and secrets
 .env
+.env.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
