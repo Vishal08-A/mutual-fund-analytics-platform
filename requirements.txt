@@ -1,0 +1,8 @@
+﻿pandas
+numpy
+matplotlib
+seaborn
+requests
+streamlit
+plotly
+jupyter
